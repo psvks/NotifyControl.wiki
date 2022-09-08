@@ -53,7 +53,7 @@ This function is used to close roblox. Is usless tho lmao
 
 ## Just usless shit.
 
-License: Check it out [here](https://github.com/Obstronomic/NotifyControl/blob/main/LICENSE)
-Changelog: Can be found on the readme.md
-Made by: OrEye and psvks.
-Author: CRNL, inc.
+* License: Check it out [here](https://github.com/Obstronomic/NotifyControl/blob/main/LICENSE)
+* Changelog: Can be found on the readme.md
+* Made by: OrEye and psvks. :bowtie: :bowtie:
+* Author: CRNL, inc.:trollface:
