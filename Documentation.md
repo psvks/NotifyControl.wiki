@@ -58,12 +58,11 @@ This function is used to close roblox. Is usless tho lmao
 local notifyControl = loadstring(game:HttpGetAsync("https://obstronomic.github.io/photo_server/RBXL/notifyControl.lua"))()
 local seconds = 5
 
-notifyControl:notify("TEST", "This is the description.")
+notify("TEST", "This is the description.")
 wait(2)
-notifyControl:notify("Roblox closing in "..seconds.." seconds.")
+notify("NotifyControl EXAMPLE", "Roblox closing in "..seconds.." seconds.")
 wait(seconds)
-notifyControl:exit()
-
+exit()
 ```
 
 ## Just usless shit.
