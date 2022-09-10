@@ -62,5 +62,5 @@ UICORE:CreateNotify("Untitled", "untitled game vers")
 wait(10)
 UICORE:CreateNotify("title", "closing game in 10 seconds")
 wait(10)
-UICORE:exit()
+UICORE:ExitClient()
 ```
