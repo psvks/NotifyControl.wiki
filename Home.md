@@ -3,9 +3,8 @@
 This documentation is unfinished. This means that this page can change at anytime/update
 
 
-This is to create your own scripts with custom notifications without the boring roblox notifications.
-
-please do not judge by the versions as this script was created by me but I deleted it.
+This is to create your own scripts with custom notifications without the boring roblox notifications.  
+_**script for only educational purposes**_
 
 NOTE: This script is still in beta. Please contact me if there are bugs or problems. Thanks. psvks#4788
 
@@ -22,7 +21,7 @@ loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/Obstronomic/Noti
 
 ## Additional info.
 
-LICENSE: [Click here.](https://github.com/Obstronomic/NotifyControl/blob/main/LICENSE)
+LICENSE: [Click here.](https://github.com/Obstronomic/NotifyControl/blob/main/LICENSE)  
 DOCUMENTATION: [Click here.](https://github.com/Obstronomic/NotifyControl/wiki/Documentation)
 
 **EVERY EXPLOIT MIGHT BE PATCHED IN THE NEXT DAYS. USE AT YOUR OWN RISK**
