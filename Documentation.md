@@ -43,12 +43,12 @@ As this function is not avaliable. This function will not do anything and it won
 local uri = "https://raw.githubusercontent.com/Obstronomic/NotifyControl/main/notifyControl.lua"
 local UICORE = loadstring(game:HttpGetAsync(uri))()
 
-UICORE:exit(<void>)
+UICORE:ExitClient(<void>)
 
 ```
 
 `UICORE` requests `URI`  
-By typing `UICORE:testNotify()` requests a function stated in the URI or UICORE.  
+By typing `UICORE:ExitClient()` requests a function stated in the URI or UICORE.  
 This function stated will close ``RobloxClientBeta.exe`
 
 ***
