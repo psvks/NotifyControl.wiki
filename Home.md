@@ -16,7 +16,7 @@ To initialize the script. Use this loadstring:
 
 
 ```lua
-loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/Obstronomic/NotifyControl/main/notifyControl.lua"))()
+loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/psvks/NotifyControl/main/notifyControl.lua"))()
 ```
 
 ## Additional info.
