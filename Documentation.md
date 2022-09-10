@@ -1,73 +1,66 @@
-## Introduction
+## Documentation  
+**LAST UPDATE: 4:34 PM (CEST | GMT+2)**
 
-This documentation is unfinished. This means that this page can change at anytime/update
-
-
-This is to create your own scripts with custom notifications without the boring roblox notifications.
-
-please do not judge by the versions as this script was created by me but I deleted it.
-
-NOTE: This script is still in beta. Please contact me if there are bugs or problems. Thanks. psvks#4788
-
-Current verison: Notify Control v573m
-
-## Initialize
-
-To initialize the script. Use this loadstring: (two options. https://obstronomic.github.io/ will be faster than github. Approved test XD)
-
+### Create notify function usage:  
 
 ```lua
-loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/Obstronomic/NotifyControl/main/notifyControl.lua"))()
+local uri = "https://raw.githubusercontent.com/Obstronomic/NotifyControl/main/notifyControl.lua"
+local UICORE = loadstring(game:HttpGetAsync(uri))()
 
-loadstring(game:HttpGetAsync("https://obstronomic.github.io/photo_server/RBXL/notifyControl.lua"))()
+UICORE:CreateNotify("Title goes here.", "Description here.")
+
 ```
 
-## Documentation.
+`UICORE` requests `URI`  
+By typing `UICORE:CreateNotify()` requests a function stated in the URI or UICORE.  
+`UICORE:CreateNotify("title")` the title is always first.  
+`UICORE:CreateNotify("title", "description")` the description is always second.
 
 
-### Create notify
 
-CODE:
-```css
-notify(<any>:title, <any>:description)
-```
-Notify can have up to 160 letters. Recommended.
+***
 
-I think everybody knows. EX: notify("Hello", "Hello world. This is description.")
+### Create test notify: This function is not avaliable or discontinued
 
-### Create test notify (for devs lmaooo)
+```lua
+local uri = "https://raw.githubusercontent.com/Obstronomic/NotifyControl/main/notifyControl.lua"
+local UICORE = loadstring(game:HttpGetAsync(uri))()
 
-CODE:
-```css
-testNotify(<void>)
-```
-deploys test title. This is usless. Its only used by NotifyControl Developers so fuck...
+UICORE:testNotify(<void>)
 
-
-### Client shutdown
-CODE:
-```css
-exit(<void>)
-```
-This function is used to close roblox. Is usless tho lmao
-
-
-## Examples.
-
-```css
-local notifyControl = loadstring(game:HttpGetAsync("https://obstronomic.github.io/photo_server/RBXL/notifyControl.lua"))()
-local seconds = 5
-
-notify("TEST", "This is the description.")
-wait(2)
-notify("NotifyControl EXAMPLE", "Roblox closing in "..seconds.." seconds.")
-wait(seconds)
-exit()
 ```
 
-## Just usless shit.
+`UICORE` requests `URI`  
+By typing `UICORE:testNotify()` requests a function stated in the URI or UICORE.  
+As this function is not avaliable. This function will not do anything and it won't print an error to thru the developer console
 
-* License: Check it out [here](https://github.com/Obstronomic/NotifyControl/blob/main/LICENSE)
-* Changelog: Can be found on the readme.md
-* Made by: OrEye and psvks. :bowtie: :bowtie:
-* Author: CRNL, inc.:trollface:
+
+***
+
+### Exit client : Useful for developers
+
+```lua
+local uri = "https://raw.githubusercontent.com/Obstronomic/NotifyControl/main/notifyControl.lua"
+local UICORE = loadstring(game:HttpGetAsync(uri))()
+
+UICORE:exit()
+
+```
+
+`UICORE` requests `URI`  
+By typing `UICORE:testNotify()` requests a function stated in the URI or UICORE.  
+This function stated will close ``RobloxClientBeta.exe`
+
+***
+
+## EXAMPLES
+
+```lua
+local UICORE = loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/Obstronomic/NotifyControl/main/notifyControl.lua"))()
+
+UICORE:CreateNotify("Untitled", "untitled game vers")
+wait(10)
+UICORE:CreateNotify("title", "closing game in 10 seconds")
+wait(10)
+UICORE:exit()
+```
