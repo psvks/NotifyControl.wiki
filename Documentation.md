@@ -43,7 +43,7 @@ As this function is not avaliable. This function will not do anything and it won
 local uri = "https://raw.githubusercontent.com/Obstronomic/NotifyControl/main/notifyControl.lua"
 local UICORE = loadstring(game:HttpGetAsync(uri))()
 
-UICORE:exit()
+UICORE:exit(<void>)
 
 ```
 
