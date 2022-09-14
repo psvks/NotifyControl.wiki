@@ -1,5 +1,5 @@
 ## Documentation  
-**LAST UPDATE: 4:34 PM (CEST | GMT+2)**
+**LAST UPDATE: 10/9/22 4:34 PM (CEST | GMT+2)**
 
 ### Create notify function usage:  
 
